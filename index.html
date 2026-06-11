@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rodin | Product Design, AI Coding & Visual Experiments</title>
+  <meta name="description" content="罗丹 Rodin 的个人作品集。收纳产品设计、AI Coding、视觉实验、真实发布与组织实践。">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="boot-overlay" aria-hidden="true">
+    <canvas class="signal-field signal-field-boot" data-signal-field="boot"></canvas>
+    <div class="boot-overlay-panel">
+      <p>Booting Rodin OS...</p>
+      <p>Loading Product Works...</p>
+      <p>Loading AI Build Lab...</p>
+      <p>Loading Visual Archive...</p>
+      <p>System Ready.</p>
+    </div>
+  </div>
+  <div class="app-transition" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="noise"></div>
+  <div class="grid-parallax" aria-hidden="true"></div>
+
+  <div class="command-palette" role="dialog" aria-modal="true" aria-label="Command Palette" hidden>
+    <canvas class="signal-field signal-field-palette" data-signal-field="palette"></canvas>
+    <div class="palette-panel">
+      <div class="command-bar">
+        <span class="command-icon">/</span>
+        <span class="command-text">Command Palette</span>
+        <kbd>ESC</kbd>
+      </div>
+      <div class="palette-list">
+        <a class="app-link" href="./pages/products/index.html"><span class="app-icon product-icon"></span><strong>Open Product Works</strong><em>产品作品总页</em></a>
+        <a class="app-link" href="./pages/visual/index.html"><span class="app-icon visual-icon"></span><strong>Open Visual Lab</strong><em>视觉实验档案</em></a>
+        <a class="app-link" href="./pages/practice/index.html"><span class="app-icon director-icon"></span><strong>Open Practice Log</strong><em>实习 / 实验室 / 荣誉</em></a>
+        <a href="#playground"><span class="app-icon os-icon"></span><strong>Run Playground.exe</strong><em>修复 Rodin OS 小游戏</em></a>
+        <a href="#signal"><span class="app-icon launch-icon"></span><strong>Send Signal</strong><em>联系罗丹</em></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand-mark" href="#home" aria-label="Rodin Home">
+      <span class="mark-dot"></span>
+      <span>Rodin</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#works">Works</a>
+      <a href="#lab">Lab</a>
+      <a href="#meet">About</a>
+      <a href="#signal">Contact</a>
+      <button class="palette-trigger search-trigger" type="button" aria-label="Search">⌕</button>
+      <button class="language-toggle" type="button" aria-label="Language switch placeholder">CN-EN</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">PRODUCT / AI CODING / VISUAL</p>
+          <h1>罗丹 Rodin</h1>
+          <p class="subtitle">产品设计 / AI Coding / 视觉实验</p>
+          <p class="intro">我用产品思维、AI Coding 和视觉叙事，把真实问题与个人灵感做成网页、工具、App 原型和可发布的数字体验。</p>
+          <p class="os-note">Rodin OS 是我整理个人作品、AI 实验、视觉档案与组织经历的方式。</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#works">View Works</a>
+            <a class="secondary-action" href="#meet">About Rodin</a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <article class="hero-preview">
+            <p class="eyebrow">FEATURED PREVIEW</p>
+            <h2>把问题做成可用的小产品</h2>
+            <div class="preview-list">
+              <a class="app-link" href="./pages/products/invoice-detective.html"><span>LIVE</span><strong>发票侦探</strong></a>
+              <a class="app-link" href="./pages/products/upnow.html"><span>PROTOTYPE</span><strong>UPNOW</strong></a>
+              <a class="app-link" href="./pages/products/xml-tool.html"><span>PUBLISHED</span><strong>XML 发票工具</strong></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section works-section">
+      <div class="section-heading">
+        <p class="eyebrow">FEATURED WORKS</p>
+        <h2>精选作品</h2>
+        <p>先看最能说明我产品判断、AI 构建和落地意识的三个项目。</p>
+      </div>
+      <div class="featured-grid">
+        <article class="case-card featured-case" tabindex="0" aria-expanded="false" data-page="./pages/products/invoice-detective.html">
+          <span class="status-pill live">Live / Landing Page</span>
+          <h3>发票侦探 Invoice Detective</h3>
+          <p>解决发票报销前找不到、看不懂、重复提交、文件混乱和核对慢的问题。</p>
+          <a class="detail-link app-link" href="./pages/products/invoice-detective.html">查看详情</a>
+        </article>
+        <article class="case-card" tabindex="0" aria-expanded="false" data-page="./pages/products/upnow.html">
+          <span class="status-pill prototype">Prototype</span>
+          <h3>UPNOW</h3>
+          <p>把久坐人群的运动提醒，从“自律压力”变成低门槛的小动作陪伴。</p>
+          <a class="detail-link app-link" href="./pages/products/upnow.html">查看详情</a>
+        </article>
+        <article class="case-card" tabindex="0" aria-expanded="false" data-page="./pages/products/xml-tool.html">
+          <span class="status-pill published">Published Tool</span>
+          <h3>XML 发票工具</h3>
+          <p>围绕 XML 发票字段解析、可视化展示和信息核对路径展开的工具实践。</p>
+          <a class="detail-link app-link" href="./pages/products/xml-tool.html">查看详情</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="systems" class="section systems-section">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORE RODIN OS</p>
+        <h2>Explore Rodin OS</h2>
+        <p>Rodin OS 是我整理作品与经历的方式，包含产品作品、AI 构建实验、视觉档案、真实工作、组织实践和个人履历。</p>
+      </div>
+      <div class="app-grid">
+        <a class="system-card app-link" href="./pages/products/index.html"><span class="app-icon product-icon"></span><small>01</small><h3>Product Works</h3><p>产品作品与交互案例。</p><b>Featured Cases</b></a>
+        <a class="system-card" href="#lab"><span class="app-icon ai-icon"></span><small>02</small><h3>AI Build Lab</h3><p>从 2024 开始的 AI Coding 实验。</p><b>Vibe Coding</b></a>
+        <a class="system-card app-link" href="./pages/visual/index.html"><span class="app-icon visual-icon"></span><small>03</small><h3>Visual Lab</h3><p>品牌、IP、AIGC 和网页叙事。</p><b>Visual Archive</b></a>
+        <a class="system-card app-link" href="./pages/practice/internship.html"><span class="app-icon launch-icon"></span><small>04</small><h3>Experience Log</h3><p>真实工作、发布、审核与增长。</p><b>Launch Record</b></a>
+        <a class="system-card app-link" href="./pages/practice/idl-lab.html"><span class="app-icon director-icon"></span><small>05</small><h3>Lab Director</h3><p>实验室主任与组织实践。</p><b>Team System</b></a>
+        <a class="system-card app-link" href="./pages/practice/achievements.html"><span class="app-icon os-icon"></span><small>06</small><h3>Resume & Awards</h3><p>简历、技能、荣誉与证书。</p><b>Profile Archive</b></a>
+      </div>
+    </section>
+
+    <section id="meet" class="section meet-section">
+      <figure class="meet-photo">
+        <img src="./images/rodin-portrait-blue.png" alt="罗丹侧身头像" loading="lazy">
+      </figure>
+      <div class="meet-copy">
+        <p class="eyebrow">MEET RODIN</p>
+        <h2>系统背后的人</h2>
+        <p>我是罗丹，一名工业设计背景的产品与 AI 构建实践者。从 2024 年开始，我用 AI Coding、产品思维和视觉叙事，把真实问题、课程作业和个人灵感做成网页、工具、App 原型与可发布的数字体验。</p>
+        <div class="meet-tags">
+          <span>Product Thinking</span>
+          <span>AI Coding</span>
+          <span>Visual Narrative</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="lab" class="section lab-section">
+      <canvas class="signal-field signal-field-lab" data-signal-field="lab"></canvas>
+      <div class="section-heading">
+        <p class="eyebrow">AI Build Lab</p>
+        <h2>从 2024 开始，把灵感快速变成可访问的东西。</h2>
+      </div>
+      <div class="timeline-panel">
+        <div class="timeline-item">
+          <i></i>
+          <span>2024</span>
+          <h3>开始 vibe coding</h3>
+          <p>用 AI 辅助生成网页、工具和产品原型，建立“先做出来再验证”的构建习惯。</p>
+        </div>
+        <div class="timeline-item">
+          <i></i>
+          <span>2025</span>
+          <h3>形成工具站与落地页矩阵</h3>
+          <p>形成多个小工具站、落地页和网页叙事实验，覆盖发票、效率、健康、演讲内容等场景。</p>
+        </div>
+        <div class="timeline-item mimo-stage">
+          <i></i>
+          <span>MIMO</span>
+          <h3>MIMO：阶段性认可，不是起点</h3>
+          <p>基于前期 AI Coding 与小工具实践，我申请并获得小米 MIMO「百亿补贴」计划入选开发者资源，用于继续推进工具产品优化。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="visual" class="section visual-section">
+      <div class="visual-frame">
+        <div class="runway-orbit"></div>
+        <div class="exhibit-plate parallax-layer"></div>
+        <div class="visual-copy">
+          <p class="eyebrow">Visual Lab</p>
+          <h2>在黑色空间里，存放视觉实验。</h2>
+          <p>品牌、IP、AIGC 图像、网页叙事与实验性视觉不再散落在作品夹里，而是作为 Rodin OS 的视觉引擎存在。</p>
+        </div>
+        <div class="visual-tags">
+          <span>AIGC Experiments</span>
+          <span>Earth Ring</span>
+          <span>Brand Systems</span>
+          <span>IP Characters</span>
+          <span>Speech Web Experiment</span>
+        </div>
+      </div>
+      <div class="visual-gallery">
+        <article class="gallery-card app-card-link" data-page="./pages/visual/earth-ring.html" tabindex="0">
+          <span>AIGC EXPERIMENT</span>
+          <h3>大地之环 Earth Ring</h3>
+          <p>一次关于自然、循环、地貌与未来仪式感的 AIGC 视觉实验。</p>
+        </article>
+        <article class="gallery-card app-card-link" data-page="./pages/visual/index.html" tabindex="0">
+          <span>BRAND SYSTEMS</span>
+          <h3>品牌视觉系统</h3>
+          <p>收纳课程品牌、活动主视觉和面向产品包装的视觉语言尝试。</p>
+        </article>
+        <article class="gallery-card app-card-link" data-page="./pages/visual/index.html" tabindex="0">
+          <span>IP CHARACTERS</span>
+          <h3>IP 角色设计</h3>
+          <p>记录角色设定、风格探索、表情和应用场景的视觉表达。</p>
+        </article>
+        <article class="gallery-card app-card-link" data-page="./pages/visual/speech-web.html" tabindex="0">
+          <span>WEB NARRATIVE</span>
+          <h3>Speech Web Experiment</h3>
+          <p>把励志演讲内容从 PPT 和文字，转译成可滚动、可浏览的网页叙事实验。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section split-section">
+      <div class="section-heading sticky-heading">
+        <p class="eyebrow">Experience Log</p>
+        <h2>真实发布、审核、增长与协作。</h2>
+      </div>
+      <div class="log-panel">
+        <div class="role-card">
+          <span>INTERNSHIP</span>
+          <h3>长沙快智科技有限公司 / 产品经理助理</h3>
+          <p>2025.07 - 2025.09</p>
+        </div>
+        <p class="log-line"><span>[Product Launch]</span> 整理 App Store 元数据、隐私信息与审核材料。</p>
+        <p class="log-line"><span>[Growth]</span> 参与 ASO 关键词、SEO 页面与小红书内容整理。</p>
+        <p class="log-line"><span>[Delivery]</span> 对接设计与前端，跟进需求交付和测试反馈。</p>
+        <p class="log-line"><span>[Recognition]</span> MIMO 入选开发者作为阶段性认证和资源加速器。</p>
+      </div>
+    </section>
+
+    <section id="director" class="section director-section">
+      <div class="director-layout">
+        <div class="director-left">
+          <div class="section-heading">
+            <p class="eyebrow">Lab Director</p>
+            <h2>我不只设计产品，也设计团队如何协作。</h2>
+          </div>
+          <div class="metric-grid">
+            <article class="app-card-link" data-page="./pages/practice/idl-lab.html" tabindex="0">
+              <strong>65</strong>
+              <span>人团队统筹</span>
+            </article>
+            <article class="app-card-link" data-page="./pages/practice/idl-lab.html" tabindex="0">
+              <strong>3+</strong>
+              <span>重点项目推进</span>
+            </article>
+            <article class="app-card-link" data-page="./pages/practice/idl-lab.html" tabindex="0">
+              <strong>3000</strong>
+              <span>元校友会赞助</span>
+            </article>
+            <article>
+              <strong>4</strong>
+              <span>双创班评优</span>
+            </article>
+          </div>
+        </div>
+        <figure class="lab-photo-card">
+          <img src="./images/rodin-lab-discussion.png" alt="IDL 实验室讨论现场" loading="lazy">
+          <figcaption>IDL 实验室讨论现场 / 团队协作与项目推进</figcaption>
+        </figure>
+      </div>
+      <div class="director-wall">
+        <article>
+          <span>TEAM SYSTEM</span>
+          <h3>65 人团队如何运转</h3>
+          <p>项目分发、成员协作、活动推进、年度总结与材料沉淀。</p>
+        </article>
+        <article>
+          <span>PROJECTS INCUBATED</span>
+          <h3>XML 发票工具 / 研狐智能体</h3>
+          <p>把实验室项目从想法、任务拆解推进到阶段性研发与展示。</p>
+        </article>
+        <article>
+          <span>ACTIVITY WALL</span>
+          <h3>活动照片与推文档案</h3>
+          <p>后续接入活动照片、公众号推文截图、赞助材料和评优记录。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="playground" class="section playground-section">
+      <canvas class="signal-field signal-field-playground" data-signal-field="playground"></canvas>
+      <div class="section-heading">
+        <p class="eyebrow">PLAYGROUND.EXE</p>
+        <h2>Fix Rodin OS 小游戏</h2>
+        <p>激活 6 个系统模块，把它们从 ERROR / OFFLINE 修复为 READY。完成后会解锁一个隐藏项目入口。</p>
+      </div>
+      <div class="playground-panel">
+        <button type="button" class="fix-node" data-module="Product Works"><span>ERROR</span><strong>Product Works</strong></button>
+        <button type="button" class="fix-node" data-module="AI Build Lab"><span>OFFLINE</span><strong>AI Build Lab</strong></button>
+        <button type="button" class="fix-node" data-module="Visual Lab"><span>ERROR</span><strong>Visual Lab</strong></button>
+        <button type="button" class="fix-node" data-module="Experience Log"><span>OFFLINE</span><strong>Experience Log</strong></button>
+        <button type="button" class="fix-node" data-module="Lab Director"><span>ERROR</span><strong>Lab Director</strong></button>
+        <button type="button" class="fix-node" data-module="Rodin OS"><span>OFFLINE</span><strong>Rodin OS</strong></button>
+      </div>
+      <div class="playground-result" aria-live="polite">
+        <p>Awaiting repair sequence...</p>
+        <a class="hidden-entry app-link" href="./pages/templates/product-case.html">Open Hidden Template Vault</a>
+      </div>
+    </section>
+
+    <section id="achievements" class="section achievement-section">
+      <div class="section-heading">
+        <p class="eyebrow">Achievement Cabinet</p>
+        <h2>不是堆奖项，而是能力被验证的痕迹。</h2>
+      </div>
+      <div class="badge-cabinet">
+        <article class="achievement-badge" tabindex="0">
+          <div class="badge-face badge-front">
+            <span>Award</span>
+            <strong>NCDA 全国三等奖</strong>
+          </div>
+          <div class="badge-face badge-back">
+            <p>能力翻译：问题定义、方案叙事、视觉表达与竞赛材料整合。</p>
+          </div>
+        </article>
+        <article class="achievement-badge" tabindex="0">
+          <div class="badge-face badge-front">
+            <span>Certificate</span>
+            <strong>CET-6</strong>
+          </div>
+          <div class="badge-face badge-back">
+            <p>能力翻译：支持英文产品资料阅读、海外社区内容整理与 App Store 材料理解。</p>
+          </div>
+        </article>
+        <article class="achievement-badge" tabindex="0">
+          <div class="badge-face badge-front">
+            <span>Copyright</span>
+            <strong>软著 2 项</strong>
+          </div>
+          <div class="badge-face badge-back">
+            <p>能力翻译：真实工具型产品的材料沉淀与知识产权意识。</p>
+          </div>
+        </article>
+        <article class="achievement-badge" tabindex="0">
+          <div class="badge-face badge-front">
+            <span>Launch</span>
+            <strong>MIMO 入选开发者</strong>
+          </div>
+          <div class="badge-face badge-back">
+            <p>能力翻译：AI Coding 与工具站实践获得外部认可。</p>
+          </div>
+        </article>
+        <article class="achievement-badge" tabindex="0">
+          <div class="badge-face badge-front">
+            <span>Leadership</span>
+            <strong>IDL 实验室主任</strong>
+          </div>
+          <div class="badge-face badge-back">
+            <p>能力翻译：多人协作、项目分发、活动组织和成果沉淀。</p>
+          </div>
+        </article>
+        <article class="achievement-badge" tabindex="0">
+          <div class="badge-face badge-front">
+            <span>Growth</span>
+            <strong>ASO / SEO 实践</strong>
+          </div>
+          <div class="badge-face badge-back">
+            <p>能力翻译：关注产品被发布、被搜索、被访问和被反馈的完整链路。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="profile" class="section profile-section">
+      <div class="about-system">
+        <p class="eyebrow">About This System</p>
+        <h2>RODIN OS v2026</h2>
+        <dl>
+          <div><dt>Name</dt><dd>罗丹 Rodin</dd></div>
+          <div><dt>Major</dt><dd>Industrial Design</dd></div>
+          <div><dt>Mode</dt><dd>Product / AI / Visual / Leadership</dd></div>
+          <div><dt>Drivers</dt><dd>UX, AI Coding, Launch, Visual Lab, Team System</dd></div>
+        </dl>
+      </div>
+      <div id="signal" class="contact-card signal-station">
+        <div class="signal-profile">
+          <img src="./images/rodin-profile-glasses.png" alt="罗丹" loading="lazy">
+        </div>
+        <p class="eyebrow">SIGNAL STATION</p>
+        <h2>向罗丹发送一条建造信号</h2>
+        <p class="signal-copy">如果你也在做产品、AI、视觉实验，或者有一个奇怪但有趣的想法，欢迎把它发射给我。</p>
+        <div class="signal-actions">
+          <a class="send-signal" href="mailto:rodin260599@qq.com">Send Signal</a>
+          <button class="copy-email" type="button" data-email="rodin260599@qq.com">Copy Email</button>
+        </div>
+        <p class="signal-feedback" aria-live="polite">Signal channel idle.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
